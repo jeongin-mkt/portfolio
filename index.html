@@ -88,6 +88,7 @@ body{
   margin:0;background:var(--bg);color:var(--ink);
   font-family:'Pretendard Variable',Pretendard,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;
   line-height:1.6;font-size:16px;
+  word-break:keep-all;overflow-wrap:break-word;
   font-feature-settings:'ss01';
 }
 a{color:inherit}
@@ -348,6 +349,9 @@ footer .mail{font-size:16px}
   .vgrid{grid-template-columns:repeat(2,1fr)}
   .vcard.wide{grid-column:span 2}
   .hero{padding:48px 0 40px}
+  .hero h1{font-size:min(40px,calc((100vw - 48px)/11.2))}
+  .shead h2{font-size:min(26px,calc((100vw - 48px)/15))}
+  .shead h2 .live{margin-left:0}
   section{padding:48px 0 8px}
   .pscroll{height:440px}
 }
@@ -814,10 +818,10 @@ const VMETA = {
   video_08:{t:"각질 케어 후킹 숏폼", c:"화장 전에 걱정 없는 피부결", r:"기획 · 편집", tag:"work"},
   video_10:{t:"화장품 소개 출연형 숏폼", c:"뭘 바를지 고민 없는 화장대", r:"기획 · 편집", tag:"work"},
   video_11:{t:"다이어트 영양제 소개 출연형 숏폼", c:"굶지 않고 챙기는 다이어트 습관", r:"기획 · 편집", tag:"work"},
-  video_13:{t:"아파트 패키지 인테리어 숏폼 · 3D + AI", c:"자재 몰라도 고민 없는 인테리어", r:"기획 · 제작", tag:"ai"},
-  video_14:{t:"비대면 공정 공유 숏폼 · 3D + AI", c:"현장에 없어도 다 보이는 공사", r:"기획 · 제작", tag:"ai"},
-  video_15:{t:"부재 중 집수리 숏폼 · 3D + AI", c:"집 비워도 걱정 없는 수리", r:"기획 · 제작", tag:"ai"},
-  video_16:{t:"이사 전 원상복구 숏폼 · 3D + AI", c:"이사 날 보증금 걱정 없는 집", r:"기획 · 제작", tag:"ai"},
+  video_13:{t:"아파트 패키지 인테리어 숏폼 · 3D + AI", c:"자재 몰라도 고민 없는 인테리어", r:"기획 · 제작", tag:"ai"},
+  video_14:{t:"비대면 공정 공유 숏폼 · 3D + AI", c:"현장에 없어도 다 보이는 공사", r:"기획 · 제작", tag:"ai"},
+  video_15:{t:"부재 중 집수리 숏폼 · 3D + AI", c:"집 비워도 걱정 없는 수리", r:"기획 · 제작", tag:"ai"},
+  video_16:{t:"이사 전 원상복구 숏폼 · 3D + AI", c:"이사 날 보증금 걱정 없는 집", r:"기획 · 제작", tag:"ai"},
 };
 const VGROUPS = [
   {t:"리빙·인테리어 숏폼", note:"아파트 인테리어·집수리 숏폼 샘플 · 3D + AI 직접 제작", keys:["video_13","video_14","video_15","video_16"]},
